@@ -3,6 +3,8 @@
 Yeni mail gelince **bütün ekranı alevler kaplar**, bir bildirim melodisi çalar ve Türkçe bir ses
 **"Mail geldi! Açılmamış mailiniz var."** der.
 
+![Mail geldi ekranı](docs/screenshot.jpg)
+
 Program bilgisayardaki **klasik Outlook**'u dinler, arka planda sağ alttaki simge alanında sessizce bekler.
 
 ---
